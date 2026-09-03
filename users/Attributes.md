@@ -35,16 +35,6 @@ When the server attributes a track, it calls `getTrackAttributeValues(helper)` o
 
 Sources can use identities from identifiers to look up metadata in an external database (e.g., MusicBrainz, Last.fm).
 
-## Entity coverage
-
-Attribute sources provide metadata for three entity types:
-
-- **Tracks** — title, duration, genre, BPM, lyrics, waveform data, etc.
-- **Artists** — name, biography, artist image
-- **Albums** — title, release date, cover art, label
-
-Plugins define which attributes they register and supply; the server stores whatever they return.
-
 ## Re-attribution
 
 Attribute tasks can be run manually from Settings → Tasks:

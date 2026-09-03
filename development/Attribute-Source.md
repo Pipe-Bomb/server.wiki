@@ -6,22 +6,22 @@ An `AttributeSource` is the plugin component that enriches tracks, artists, and 
 
 ```ts
 ctx.registerAttributeSource({
-	id: "my-source",
-	enable(apiCtx) {
-		/* register attribute definitions */
-	},
-	getName() {
-		return "My Attribute Source";
-	},
-	async getTrackAttributeValues(helper) {
-		/* return metadata */
-	},
-	async getArtistAttributeValues(helper) {
-		/* return metadata */
-	},
-	async getAlbumAttributeValues(helper) {
-		/* return metadata */
-	},
+  id: "my-source",
+  enable(apiCtx) {
+    /* register attribute definitions */
+  },
+  getName() {
+    return "My Attribute Source";
+  },
+  async getTrackAttributeValues(helper) {
+    /* return metadata */
+  },
+  async getArtistAttributeValues(helper) {
+    /* return metadata */
+  },
+  async getAlbumAttributeValues(helper) {
+    /* return metadata */
+  },
 });
 ```
 
@@ -84,8 +84,8 @@ The `TrackAttributionHelper` gives you:
 
 | Method                                              | Purpose                                                                  |
 | --------------------------------------------------- | ------------------------------------------------------------------------ |
-| `getIdentity(id, pluginId)`                         | Get an identity produced by a named [[users/Identifiers]]                      |
-| `getCompletedAttributeKeys()`                       | Keys already filled by earlier sources — lets you skip redundant lookups |
+| `getIdentity(id, pluginId)`                         | Get an identity produced by a named [[users/Identifiers]]                |
+| `getCompletedAttributeKeys()`                       | Keys already filled by earlier sources - lets you skip redundant lookups |
 | `getTrackUuid()`                                    | The server's internal UUID for this track                                |
 | `getPluginId()` / `getLibraryId()` / `getTrackId()` | The track's library coordinates                                          |
 | `getAudioProducer()`                                | Access the raw audio (for reading embedded tags, etc.)                   |

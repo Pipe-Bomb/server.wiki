@@ -27,14 +27,14 @@ Identities are used to automatically merge artists and albums. If two entities h
 | `ArtistIdentifier` | Identifies artists                                               |
 | `AlbumIdentifier`  | Identifies albums; target is `"artist"` or `"album"`             |
 
-The `target` field on track and album identifiers controls which entity the resulting identity is stored against — this allows a track identifier to also produce an artist or album identity as a side effect of its lookup.
+The `target` field on track and album identifiers controls which entity the resulting identity is stored against - this allows a track identifier to also produce an artist or album identity as a side effect of its lookup.
 
 ## Dependencies
 
 Identifiers declare hard and soft dependencies on other identifiers:
 
-- **Hard dependency** (`getDependencies()`) — this identifier only runs after the listed identifiers have completed and their identities are available
-- **Soft dependency** (`getSoftDependencies()`) — this identifier prefers to run after the listed identifiers but will run regardless
+- **Hard dependency** (`getDependencies()`) - this identifier only runs after the listed identifiers have completed and their identities are available
+- **Soft dependency** (`getSoftDependencies()`) - this identifier prefers to run after the listed identifiers but will run regardless
 
 This lets you chain identifiers: e.g., a MusicBrainz track identifier depends on a basic ISRC identifier that extracts the ISRC from the file's tags.
 

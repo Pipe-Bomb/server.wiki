@@ -4,7 +4,7 @@ This page picks up after [[Installation]] - the server is running and you have a
 
 ## Ephemeral sources: no scanning required
 
-If you install a plugin that provides an [[users/Ephemeral-Sources|ephemeral source]] (e.g., a YouTube or Spotify integration), you can search and play from that external catalog immediately — no library scan needed. Install the plugin, configure it if required, and use the search page.
+If you install a plugin that provides an [[users/Ephemeral-Sources|ephemeral source]] (e.g., a YouTube or Spotify integration), you can search and play from that external catalog immediately - no library scan needed. Install the plugin, configure it if required, and use the search page.
 
 Ephemeral sources and local libraries are complementary. Many setups use both: a local library for owned music and an ephemeral source for discovering or playing music not in the local collection.
 
@@ -46,7 +46,7 @@ After installing, trigger an attribute run from **Settings → System → Tasks*
 
 ## Automating with workflows
 
-Once everything is working manually, set up a [[users/Workflows|workflow]] to automate recurring tasks — for example, a cron trigger that scans all libraries and then attributes new tracks on a nightly schedule.
+Once everything is working manually, set up a [[users/Workflows|workflow]] to automate recurring tasks - for example, a cron trigger that scans all libraries and then attributes new tracks on a nightly schedule.
 
 ## Related pages
 

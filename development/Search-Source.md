@@ -6,17 +6,17 @@ A `SearchSource` is the plugin component that provides the search algorithm for 
 
 ```ts
 ctx.registerSearchSource({
-	id: "my-search",
-	enable(apiCtx) {},
-	getName() {
-		return "My Search";
-	},
-	getCapabilities(entities) {
-		return { sortMethods: [], filterableAttributes: [] };
-	},
-	async search(query) {
-		return { tracks: [], artists: [], albums: [] };
-	},
+  id: "my-search",
+  enable(apiCtx) {},
+  getName() {
+    return "My Search";
+  },
+  getCapabilities(entities) {
+    return { sortMethods: [], filterableAttributes: [] };
+  },
+  async search(query) {
+    return { tracks: [], artists: [], albums: [] };
+  },
 });
 ```
 
@@ -24,7 +24,7 @@ ctx.registerSearchSource({
 
 ### `enable(apiCtx)`
 
-Called once on registration. The `SearchSourceApiContext` is currently empty — use it for any future setup.
+Called once on registration. The `SearchSourceApiContext` is currently empty - use it for any future setup.
 
 ### `getName()`
 
@@ -87,10 +87,10 @@ async search(query) {
 | `entities.tracks`  | `{ limit, page? }`    | How many track UUIDs to return                                |
 | `entities.artists` | `{ limit, page? }`    | How many artist UUIDs to return                               |
 | `entities.albums`  | `{ limit, page? }`    | How many album UUIDs to return                                |
-| `sort`             | `{ key, direction }`  | Optional sort — key matches one declared in `getCapabilities` |
+| `sort`             | `{ key, direction }`  | Optional sort - key matches one declared in `getCapabilities` |
 | `filters`          | `SearchFilter[]`      | Attribute filters to apply                                    |
 
-**Return:** `SearchSourceResults` — `tracks`, `artists`, `albums` arrays of UUID strings, plus optional `trackTotal`, `artistTotal`, `albumTotal` counts.
+**Return:** `SearchSourceResults` - `tracks`, `artists`, `albums` arrays of UUID strings, plus optional `trackTotal`, `artistTotal`, `albumTotal` counts.
 
 ## Filter types
 

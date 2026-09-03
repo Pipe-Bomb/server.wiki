@@ -18,7 +18,7 @@ All other accounts are regular users. What a regular user can do is controlled e
 
 Privileges are named capabilities. The server registers system privileges; plugins cannot yet register additional privileges tied to their own features.
 
-The special privilege `*` (wildcard) grants all privileges — it is equivalent to full admin access for a regular user.
+The special privilege `*` (wildcard) grants all privileges - it is equivalent to full admin access for a regular user.
 
 ### Managing privileges
 
@@ -36,7 +36,7 @@ Plugins can request auth tokens on behalf of users via the auth client (`ctx.req
 
 ## Multi-user considerations
 
-- Playlists have visibility settings (public/private) and collaborator lists — see [[users/Playlists]]
+- Playlists have visibility settings (public/private) and collaborator lists - see [[users/Playlists]]
 - Each user can have separate per-plugin configuration via user config managers
 - The `ADMINS` environment variable is a migration path for early setups; once owners are in the database, it can be removed
 

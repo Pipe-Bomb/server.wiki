@@ -4,9 +4,9 @@ Workflows are Pipe Bomb's automation system. A workflow is a sequence of steps t
 
 ## Concepts
 
-- **Trigger** — watches for a condition and activates the workflow when it fires (e.g., a cron schedule, server startup)
-- **Step** — an action that runs as part of the workflow (e.g., scan all libraries, run a task, run another workflow)
-- **Workflow** — a named trigger + ordered list of steps
+- **Trigger** - watches for a condition and activates the workflow when it fires (e.g., a cron schedule, server startup)
+- **Step** - an action that runs as part of the workflow (e.g., scan all libraries, run a task, run another workflow)
+- **Workflow** - a named trigger + ordered list of steps
 
 Each workflow has at most one trigger and any number of steps. Steps run in order; if a step fails, the workflow stops.
 
@@ -55,7 +55,7 @@ Both triggers and steps can declare typed options that are configured in the UI:
 | `decimal`   | Decimal number             |
 | `enum`      | Dropdown from a fixed list |
 
-The enum option list is dynamic — for example the "run-workflow" step's workflow picker is populated from the live list of workflows.
+The enum option list is dynamic - for example the "run-workflow" step's workflow picker is populated from the live list of workflows.
 
 ## Related pages
 

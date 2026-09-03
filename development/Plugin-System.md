@@ -41,7 +41,7 @@ The server loads all subdirectories of the plugin directory at startup (except f
 
 1. Server starts → scans the plugin directory
 2. Each plugin directory is loaded: `package.json` is validated, the entry file is imported, the class is instantiated
-3. `enable(ctx)` is called — the plugin registers its capabilities
+3. `enable(ctx)` is called - the plugin registers its capabilities
 4. On uninstall: the plugin directory is deleted; the plugin is not hot-unloaded (restart required)
 
 ## Installing plugins
