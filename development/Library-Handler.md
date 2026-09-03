@@ -81,7 +81,7 @@ async doTracksExist(trackIds) {
 
 Called when a user plays a track. Return an `AudioProducer` matching the requested type, or `null` if the type cannot be served.
 
-See [[Streaming]] for `AudioProducer` details and the difference between stream and HLS modes.
+See [[development/Streaming]] for `AudioProducer` details and the difference between stream and HLS modes.
 
 ## Track object
 
@@ -94,11 +94,11 @@ The `Track` passed to `addTrack` is a plain object:
 }
 ```
 
-Metadata (title, duration, album art) comes from [[Attribute Source|attribute sources]], not from `addTrack`. The track `id` is all the server stores from the scan itself.
+Metadata (title, duration, album art) comes from [[development/Attribute-Source|attribute sources]], not from `addTrack`. The track `id` is all the server stores from the scan itself.
 
 ## Related pages
 
-- [[Libraries]] — user-facing explanation of libraries and scanning
-- [[Streaming]] — implementing `AudioProducer`
-- [[Attribute Source]] — providing metadata for scanned tracks
-- [[Plugin Development]] — plugin entry point and SDK overview
+- [[users/Libraries]] — user-facing explanation of libraries and scanning
+- [[development/Streaming]] — implementing `AudioProducer`
+- [[development/Attribute-Source]] — providing metadata for scanned tracks
+- [[development/Plugin-Development]] — plugin entry point and SDK overview

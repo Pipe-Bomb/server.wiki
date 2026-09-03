@@ -30,7 +30,7 @@ An attribute source is a plugin component that reads information about a track/a
 When the server attributes a track, it calls `getTrackAttributeValues(helper)` on every registered source in order. The `TrackAttributionHelper` gives the source access to:
 
 - The keys of attributes already filled by earlier sources (via `getCompletedAttributeKeys()`) - not their values, just which keys are done
-- Track identities (from [[Identifiers]])
+- Track identities (from [[users/Identifiers]])
 - File metadata (tags, path, duration)
 
 Sources can use identities from identifiers to look up metadata in an external database (e.g., MusicBrainz, Last.fm).
@@ -63,7 +63,7 @@ Playlists have a small fixed set of attributes registered by the server itself: 
 
 ## Related pages
 
-- [[Plugin System]] — registration overview
-- [[Plugin Development]] — implementing `AttributeSource`
-- [[Identifiers]] — identities that attribute sources rely on
-- [[Attributes|Attribute Types]] — full type reference (this page)
+- [[development/Plugin-System]] — registration overview
+- [[development/Plugin-Development]] — implementing `AttributeSource`
+- [[users/Identifiers]] — identities that attribute sources rely on
+- [[users/Attributes|Attribute Types]] — full type reference (this page)

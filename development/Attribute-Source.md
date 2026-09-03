@@ -48,7 +48,7 @@ enable(apiCtx) {
 }
 ```
 
-Declaring attributes here makes them available as filter targets in [[Playlists|smart playlist filters]] and [[Search|search filters]] if the currently configured search source supports it. an attribute source cannot return any attributes that it hasn't registered.
+Declaring attributes here makes them available as filter targets in [[users/Playlists|smart playlist filters]] and [[users/Search|search filters]] if the currently configured search source supports it. an attribute source cannot return any attributes that it hasn't registered.
 
 ### `getTrackAttributeValues(helper)`
 
@@ -84,7 +84,7 @@ The `TrackAttributionHelper` gives you:
 
 | Method                                              | Purpose                                                                  |
 | --------------------------------------------------- | ------------------------------------------------------------------------ |
-| `getIdentity(id, pluginId)`                         | Get an identity produced by a named [[Identifiers]]                      |
+| `getIdentity(id, pluginId)`                         | Get an identity produced by a named [[users/Identifiers]]                      |
 | `getCompletedAttributeKeys()`                       | Keys already filled by earlier sources — lets you skip redundant lookups |
 | `getTrackUuid()`                                    | The server's internal UUID for this track                                |
 | `getPluginId()` / `getLibraryId()` / `getTrackId()` | The track's library coordinates                                          |
@@ -96,7 +96,7 @@ Same pattern. The `ArtistInformationHelper` and `AlbumInformationHelper` provide
 
 ## Attribute types
 
-See [[Attributes]] for the full type list. Buffer attributes (`type: "buffer"`) carry binary data:
+See [[users/Attributes]] for the full type list. Buffer attributes (`type: "buffer"`) carry binary data:
 
 ```ts
 { key: "front", value: { extension: "jpg", buffer: imageBuffer } }
@@ -112,6 +112,6 @@ In the event that there are multiple definitions for the same attribute key, you
 
 ## Related pages
 
-- [[Attributes]] — user-facing explanation and type reference
-- [[Identifiers]] — producing the identities that attribute sources rely on
-- [[Plugin Development]] — plugin entry point and SDK overview
+- [[users/Attributes]] — user-facing explanation and type reference
+- [[users/Identifiers]] — producing the identities that attribute sources rely on
+- [[development/Plugin-Development]] — plugin entry point and SDK overview

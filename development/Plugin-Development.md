@@ -76,24 +76,24 @@ Registration methods (`registerLibraryHandler`, `registerAttributeSource`, etc.)
 
 | Component             | Registration call                    | Page                  |
 | --------------------- | ------------------------------------ | --------------------- |
-| Library Handler       | `registerLibraryHandler(handler)`    | [[Library Handler]]   |
-| Attribute Source      | `registerAttributeSource(source)`    | [[Attribute Source]]  |
-| Track Identifier      | `registerTrackIdentifier(id)`        | [[Identifiers]]       |
-| Artist Identifier     | `registerArtistIdentifier(id)`       | [[Identifiers]]       |
-| Album Identifier      | `registerAlbumIdentifier(id)`        | [[Identifiers]]       |
-| Ephemeral Source      | `registerEphemeralSource(source)`    | [[Ephemeral Sources]] |
-| Search Source         | `registerSearchSource(source)`       | [[Search Source]]     |
+| Library Handler       | `registerLibraryHandler(handler)`    | [[development/Library-Handler]]   |
+| Attribute Source      | `registerAttributeSource(source)`    | [[development/Attribute-Source]]  |
+| Track Identifier      | `registerTrackIdentifier(id)`        | [[users/Identifiers]]       |
+| Artist Identifier     | `registerArtistIdentifier(id)`       | [[users/Identifiers]]       |
+| Album Identifier      | `registerAlbumIdentifier(id)`        | [[users/Identifiers]]       |
+| Ephemeral Source      | `registerEphemeralSource(source)`    | [[users/Ephemeral-Sources]] |
+| Search Source         | `registerSearchSource(source)`       | [[development/Search-Source]]     |
 | Task                  | `registerTask(task)`                 | See below             |
-| Global config         | `registerConfigManager(mgr)`         | [[Config Manager]]    |
-| Per-user config       | `registerUserConfigManager(id, mgr)` | [[Config Manager]]    |
-| Workflow step/trigger | `getWorkflowClient()`                | [[Workflow Steps]]    |
+| Global config         | `registerConfigManager(mgr)`         | [[development/Config-Manager]]    |
+| Per-user config       | `registerUserConfigManager(id, mgr)` | [[development/Config-Manager]]    |
+| Workflow step/trigger | `getWorkflowClient()`                | [[development/Workflow-Steps]]    |
 | Language strings      | `registerLanguageDirectory(path)`    | —                     |
 | Icons                 | `registerIconDirectory(path)`        | —                     |
 | External URL source   | `registerExternalUrlSource(source)`  | —                     |
 
 ## Tasks
 
-A task is a background job users can trigger from Settings → Tasks or via a [[Workflows|workflow]] step. Register one with `ctx.registerTask(task)`:
+A task is a background job users can trigger from Settings → Tasks or via a [[users/Workflows|workflow]] step. Register one with `ctx.registerTask(task)`:
 
 ```ts
 ctx.registerTask({
@@ -124,12 +124,12 @@ ctx.registerTask({
 
 ## Related pages
 
-- [[Plugin System]] — architecture overview
-- [[Library Handler]] — implementing a music source
-- [[Attribute Source]] — implementing metadata enrichment
-- [[Search Source]] — implementing a search backend
-- [[Identifiers]] — implementing entity identification
-- [[Ephemeral Sources]] — implementing an external catalog
-- [[Config Manager]] — plugin settings
-- [[Workflow Steps]] — custom automation triggers and steps
-- [[Marketplace]] — publishing your plugin
+- [[development/Plugin-System]] — architecture overview
+- [[development/Library-Handler]] — implementing a music source
+- [[development/Attribute-Source]] — implementing metadata enrichment
+- [[development/Search-Source]] — implementing a search backend
+- [[users/Identifiers]] — implementing entity identification
+- [[users/Ephemeral-Sources]] — implementing an external catalog
+- [[development/Config-Manager]] — plugin settings
+- [[development/Workflow-Steps]] — custom automation triggers and steps
+- [[users/Marketplace]] — publishing your plugin

@@ -14,7 +14,7 @@ An ephemeral source implements both a search interface and a streaming interface
 
 ## Identity matching
 
-Ephemeral sources declare which [[Identifiers|identifiers]] they use to match external entities to local ones:
+Ephemeral sources declare which [[users/Identifiers|identifiers]] they use to match external entities to local ones:
 
 - `resolveArtistIdentifier(identifierId)` - the identifier whose output to compare against when linking an ephemeral artist to a local artist
 - `resolveAlbumIdentifier(identifierId)` - same for albums
@@ -38,7 +38,7 @@ Ephemeral sources can use an attribute source (via `useAttributeSource()` in the
 
 ## Related pages
 
-- [[Search]] — how ephemeral results appear in the search UI
-- [[Identifiers]] — identity matching between local and ephemeral entities
-- [[Libraries]] — the streaming side of ephemeral sources
-- [[Plugin Development]] — implementing `EphemeralSource`
+- [[users/Search]] — how ephemeral results appear in the search UI
+- [[users/Identifiers]] — identity matching between local and ephemeral entities
+- [[users/Libraries]] — the streaming side of ephemeral sources
+- [[development/Plugin-Development]] — implementing `EphemeralSource`

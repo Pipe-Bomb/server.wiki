@@ -10,7 +10,7 @@ The server does not know or care where the audio comes from - it could be a loca
 
 ## Scanning
 
-Scanning is the process of discovering tracks in a library and registering them with the server. It is triggered manually from Settings → Libraries, or automatically via a [[Workflows|workflow]] (e.g., on a cron schedule).
+Scanning is the process of discovering tracks in a library and registering them with the server. It is triggered manually from Settings → Libraries, or automatically via a [[users/Workflows|workflow]] (e.g., on a cron schedule).
 
 The library plugin walks the source and reports all tracks it finds. After scanning, any tracks that were previously indexed but not reported are checked with the plugin — if they no longer exist, they are removed from the database.
 
@@ -22,8 +22,8 @@ Library names come from the handler's `getName()` method - typically the plugin 
 
 ## Related pages
 
-- [[Plugin System]] — how plugins register library handlers
-- [[Plugin Development]] — implementing `LibraryHandler`
-- [[Attributes]] — metadata enrichment that runs after scanning
-- [[Identifiers]] — identity linking that runs during/after scanning
-- [[Workflows]] — automating library scans
+- [[development/Plugin-System]] — how plugins register library handlers
+- [[development/Plugin-Development]] — implementing `LibraryHandler`
+- [[users/Attributes]] — metadata enrichment that runs after scanning
+- [[users/Identifiers]] — identity linking that runs during/after scanning
+- [[users/Workflows]] — automating library scans

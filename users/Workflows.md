@@ -17,7 +17,7 @@ Each workflow has at most one trigger and any number of steps. Steps run in orde
 | `server-start` | Fires once, ~5 seconds after the server finishes starting                                                                                                                             |
 | `cron`         | Fires on a cron schedule (standard 5-field cron expression). Optional "allow rerun" setting controls whether the workflow can run again if it's still running from the previous fire. |
 
-Plugins can register additional triggers via the workflow client (see [[Workflow Steps]]).
+Plugins can register additional triggers via the workflow client (see [[development/Workflow-Steps]]).
 
 ## Built-in steps
 
@@ -26,7 +26,7 @@ Plugins can register additional triggers via the workflow client (see [[Workflow
 | `run-workflow` | Activates another workflow. Options: which workflow, allow rerun, wait for finish. |
 | `run-task`     | Runs a task and waits for finish. Options: which task and subtask.                 |
 
-Plugins can register additional steps via the workflow client (see [[Workflow Steps]]).
+Plugins can register additional steps via the workflow client (see [[development/Workflow-Steps]]).
 
 ## Creating a workflow
 
@@ -59,6 +59,6 @@ The enum option list is dynamic — for example the "run-workflow" step's workfl
 
 ## Related pages
 
-- [[Workflow Steps]] — registering custom triggers and steps from a plugin
-- [[Plugin System]] — how plugins integrate with workflows
-- [[Libraries]] — scanning libraries via workflow
+- [[development/Workflow-Steps]] — registering custom triggers and steps from a plugin
+- [[development/Plugin-System]] — how plugins integrate with workflows
+- [[users/Libraries]] — scanning libraries via workflow

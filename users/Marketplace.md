@@ -47,5 +47,5 @@ To host your own marketplace, serve a valid manifest JSON file at any stable HTT
 
 ## Related pages
 
-- [[Plugin System]] — how plugins are loaded and what they can do
-- [[Plugin Development]] — writing a plugin to publish to a marketplace
+- [[development/Plugin-System]] — how plugins are loaded and what they can do
+- [[development/Plugin-Development]] — writing a plugin to publish to a marketplace

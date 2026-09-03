@@ -36,12 +36,12 @@ Plugins can request auth tokens on behalf of users via the auth client (`ctx.req
 
 ## Multi-user considerations
 
-- Playlists have visibility settings (public/private) and collaborator lists — see [[Playlists]]
+- Playlists have visibility settings (public/private) and collaborator lists — see [[users/Playlists]]
 - Each user can have separate per-plugin configuration via user config managers
 - The `ADMINS` environment variable is a migration path for early setups; once owners are in the database, it can be removed
 
 ## Related pages
 
 - [[Installation]] — creating the owner account via the setup wizard
-- [[Playlists]] — playlist visibility and collaborators
-- [[Plugin System]] — plugins can register and check privileges
+- [[users/Playlists]] — playlist visibility and collaborators
+- [[development/Plugin-System]] — plugins can register and check privileges

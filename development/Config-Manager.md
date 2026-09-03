@@ -104,5 +104,5 @@ Both managers return a `ConfigNode` tree that the frontend renders. Available no
 
 ## Related pages
 
-- [[Plugin Development]] — plugin entry point and SDK overview
-- [[Plugin System]] — registration overview
+- [[development/Plugin-Development]] — plugin entry point and SDK overview
+- [[development/Plugin-System]] — registration overview

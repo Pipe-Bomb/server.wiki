@@ -108,5 +108,5 @@ ctx.getOption("mode", "enum", ["fast", "thorough"]);
 
 ## Related pages
 
-- [[Workflows]] — user-facing explanation of the workflow system
-- [[Plugin Development]] — plugin entry point and SDK overview
+- [[users/Workflows]] — user-facing explanation of the workflow system
+- [[development/Plugin-Development]] — plugin entry point and SDK overview

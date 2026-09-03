@@ -19,7 +19,7 @@ It returns ordered lists of UUIDs that the server then fetches and returns to th
 
 ### Attribute filters
 
-Searches can be filtered by attribute values. The search page UI allows adding attribute filters; available filter operations depend on the attribute type (see [[Attributes]]).
+Searches can be filtered by attribute values. The search page UI allows adding attribute filters; available filter operations depend on the attribute type (see [[users/Attributes]]).
 
 ### Configuring the search source
 
@@ -27,7 +27,7 @@ Go to Settings → System → Search to see available search source plugins and 
 
 ## Ephemeral search
 
-Ephemeral search queries external catalogs via [[Ephemeral Sources|ephemeral source]] plugins. Results are not stored in the database.
+Ephemeral search queries external catalogs via [[users/Ephemeral-Sources|ephemeral source]] plugins. Results are not stored in the database.
 
 Ephemeral tracks can be:
 
@@ -41,7 +41,7 @@ The search page shows separate sections for local and ephemeral results. Each se
 
 ## Related pages
 
-- [[Ephemeral Sources]] — integrating external catalogs
-- [[Attributes]] — attribute filtering in search
-- [[Plugin Development]] — implementing `SearchSource`
-- [[Libraries]] — indexed local library
+- [[users/Ephemeral-Sources]] — integrating external catalogs
+- [[users/Attributes]] — attribute filtering in search
+- [[development/Plugin-Development]] — implementing `SearchSource`
+- [[users/Libraries]] — indexed local library

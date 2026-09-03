@@ -48,7 +48,7 @@ The server loads all subdirectories of the plugin directory at startup (except f
 
 Plugins are installed from a git URL via the Settings → Installed Plugins UI or the API. The server clones the repo, runs `npm ci` and (if configured) `npm run build`, then moves the result into the plugin directory and calls `enable()` on it.
 
-See [[Marketplace]] for installing from a curated registry.
+See [[users/Marketplace]] for installing from a curated registry.
 
 ## Plugin inter-communication
 
@@ -56,10 +56,10 @@ Plugins can retrieve other loaded plugins via `ctx.getPlugin(pluginId)`. This re
 
 ## Related pages
 
-- [[Plugin Development]] — how to write a plugin
-- [[Library Handler]] — exposing a music source
-- [[Attribute Source]] — enriching metadata
-- [[Identifiers]] — canonical identity system
-- [[Ephemeral Sources]] — external catalog integration
-- [[Workflow Steps]] — custom automation
-- [[Marketplace]] — plugin registries
+- [[development/Plugin-Development]] — how to write a plugin
+- [[development/Library-Handler]] — exposing a music source
+- [[development/Attribute-Source]] — enriching metadata
+- [[users/Identifiers]] — canonical identity system
+- [[users/Ephemeral-Sources]] — external catalog integration
+- [[development/Workflow-Steps]] — custom automation
+- [[users/Marketplace]] — plugin registries

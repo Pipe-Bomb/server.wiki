@@ -48,7 +48,7 @@ Identification is triggered by the appropriate task. It can be automated by usin
 
 ## Related pages
 
-- [[Plugin System]] — registration overview
-- [[Plugin Development]] — implementing `TrackIdentifier`, `ArtistIdentifier`, `AlbumIdentifier`
-- [[Attributes]] — attribute sources that consume identities
-- [[Ephemeral Sources]] — identity matching between local and external tracks
+- [[development/Plugin-System]] — registration overview
+- [[development/Plugin-Development]] — implementing `TrackIdentifier`, `ArtistIdentifier`, `AlbumIdentifier`
+- [[users/Attributes]] — attribute sources that consume identities
+- [[users/Ephemeral-Sources]] — identity matching between local and external tracks

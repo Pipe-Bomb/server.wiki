@@ -1,6 +1,6 @@
 # Streaming
 
-When a user plays a track, the server calls `getAudioProducer(trackId, type)` on the relevant [[Library Handler]]. The returned `AudioProducer` tells the server how to deliver the audio. There are two modes: `stream` and `hls`.
+When a user plays a track, the server calls `getAudioProducer(trackId, type)` on the relevant [[development/Library-Handler]]. The returned `AudioProducer` tells the server how to deliver the audio. There are two modes: `stream` and `hls`.
 
 ## Stream mode
 
@@ -102,5 +102,5 @@ Many identifiers and attribute sources only support reading `stream`, not `hls`.
 
 ## Related pages
 
-- [[Library Handler]] — implementing `getAudioProducer`
-- [[Plugin Development]] — plugin entry point and SDK overview
+- [[development/Library-Handler]] — implementing `getAudioProducer`
+- [[development/Plugin-Development]] — plugin entry point and SDK overview

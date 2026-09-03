@@ -107,10 +107,10 @@ You are responsible for applying these filters within your search implementation
 
 ## Keeping the index up to date
 
-The server does not automatically notify a search source when tracks are added or removed. A typical pattern is to implement a plugin [[Plugin Development|task]] that rebuilds the index from the data client and register it so users can trigger it from Settings → Tasks (or via a [[Workflows|workflow]]).
+The server does not automatically notify a search source when tracks are added or removed. A typical pattern is to implement a plugin [[development/Plugin-Development|task]] that rebuilds the index from the data client and register it so users can trigger it from Settings → Tasks (or via a [[users/Workflows|workflow]]).
 
 ## Related pages
 
-- [[Search]] — user-facing explanation of how search works
-- [[Attributes]] — the attribute system that filter keys come from
-- [[Plugin Development]] — plugin entry point and SDK overview
+- [[users/Search]] — user-facing explanation of how search works
+- [[users/Attributes]] — the attribute system that filter keys come from
+- [[development/Plugin-Development]] — plugin entry point and SDK overview

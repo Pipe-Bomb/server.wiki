@@ -18,7 +18,7 @@ Each filter group contains one or more attribute filters. A track must match **a
 
 ### Rescanning filters
 
-Filter results are recalculated by the `scan-smart-filters` system task. This task re-evaluates all filter groups against the current library and updates playlist contents accordingly. It can be triggered from Settings → Tasks or via a [[Workflows|workflow]]. Filter results can be recalculated manually for a single playlist using the playlist's context menu.
+Filter results are recalculated by the `scan-smart-filters` system task. This task re-evaluates all filter groups against the current library and updates playlist contents accordingly. It can be triggered from Settings → Tasks or via a [[users/Workflows|workflow]]. Filter results can be recalculated manually for a single playlist using the playlist's context menu.
 
 ## Visibility
 
@@ -40,6 +40,6 @@ Plugins can manage playlists programmatically via the playlist client (`ctx.getP
 
 ## Related pages
 
-- [[Attributes]] — the attribute system that filters operate on
-- [[Workflows]] — automating filter rescans
-- [[Search]] — searching across the local library
+- [[users/Attributes]] — the attribute system that filters operate on
+- [[users/Workflows]] — automating filter rescans
+- [[users/Search]] — searching across the local library
