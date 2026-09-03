@@ -27,6 +27,6 @@ Pipe Bomb is a self-hosted music streaming platform. You run the server on your 
 
 ### Reference
 
-- [[Attribute Types]] — string, integer, decimal, boolean, buffer
+- [[Attributes|Attribute Types]] — string, integer, decimal, boolean, buffer
 - [[Streaming]] — HLS and raw stream modes
 - [[Marketplace]] — hosting and consuming a plugin registry

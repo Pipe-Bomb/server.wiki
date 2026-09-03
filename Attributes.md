@@ -66,4 +66,4 @@ Playlists have a small fixed set of attributes registered by the server itself: 
 - [[Plugin System]] — registration overview
 - [[Plugin Development]] — implementing `AttributeSource`
 - [[Identifiers]] — identities that attribute sources rely on
-- [[Attribute Types]] — full type reference
+- [[Attributes|Attribute Types]] — full type reference (this page)
