@@ -2,31 +2,32 @@
 
 Pipe Bomb is a self-hosted music streaming platform. You run the server on your own hardware and access your library through a modern web client.
 
-## Pages
+## Getting started
 
-### For users
+- [[Installation]] — install and configure the server
+- [[Getting Started]] — add your first library and start playing music
 
-- [[Getting Started]] — install the server, run the setup wizard, add your first library
+## Users
+
 - [[Libraries]] — what libraries are, how to add and scan them
-- [[Playlists]] — regular playlists and smart playlists with filters
+- [[Attributes]] — track, album, and artist metadata
+- [[Identifiers]] — linking entities to external databases
+- [[Playlists]] — regular playlists and smart filter playlists
 - [[Search]] — local search and ephemeral (external) sources
+- [[Ephemeral Sources]] — integrating external catalogs
 - [[Workflows]] — automating tasks with triggers and steps
-- [[Users and Privileges]] — multi-user setup, owner vs admin, per-privilege grants
+- [[Users and Privileges]] — multi-user setup and access control
+- [[Marketplace]] — adding plugin registries
 
-### For plugin developers
+## Plugin development
 
-- [[Plugin System]] — architecture overview: what plugins are and what they can register
+- [[Plugin System]] — architecture overview
 - [[Plugin Development]] — writing a plugin from scratch
-- [[Library Handler]] — exposing a music source to Pipe Bomb
-- [[Attribute Source]] — enriching tracks, albums, and artists with metadata
-- [[Identifiers]] — linking entities across sources with canonical identities
-- [[Ephemeral Sources]] — integrating external catalogs (non-indexed streaming sources)
+- [[Library Handler]] — exposing a music source
+- [[Attribute Source]] — enriching metadata
+- [[Identifiers]] — implementing entity identification
+- [[Ephemeral Sources]] — implementing an external catalog
 - [[Search Source]] — providing a search backend
 - [[Workflow Steps]] — registering custom triggers and steps
 - [[Config Manager]] — per-plugin and per-user configuration
-
-### Reference
-
-- [[Attributes|Attribute Types]] — string, integer, decimal, boolean, buffer
 - [[Streaming]] — HLS and raw stream modes
-- [[Marketplace]] — hosting and consuming a plugin registry
