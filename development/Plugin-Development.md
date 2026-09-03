@@ -74,22 +74,22 @@ Registration methods (`registerLibraryHandler`, `registerAttributeSource`, etc.)
 
 ## Registerable components
 
-| Component             | Registration call                    | Page                  |
-| --------------------- | ------------------------------------ | --------------------- |
-| Library Handler       | `registerLibraryHandler(handler)`    | [[development/Library-Handler]]   |
-| Attribute Source      | `registerAttributeSource(source)`    | [[development/Attribute-Source]]  |
-| Track Identifier      | `registerTrackIdentifier(id)`        | [[users/Identifiers]]       |
-| Artist Identifier     | `registerArtistIdentifier(id)`       | [[users/Identifiers]]       |
-| Album Identifier      | `registerAlbumIdentifier(id)`        | [[users/Identifiers]]       |
-| Ephemeral Source      | `registerEphemeralSource(source)`    | [[users/Ephemeral-Sources]] |
-| Search Source         | `registerSearchSource(source)`       | [[development/Search-Source]]     |
-| Task                  | `registerTask(task)`                 | See below             |
-| Global config         | `registerConfigManager(mgr)`         | [[development/Config-Manager]]    |
-| Per-user config       | `registerUserConfigManager(id, mgr)` | [[development/Config-Manager]]    |
-| Workflow step/trigger | `getWorkflowClient()`                | [[development/Workflow-Steps]]    |
-| Language strings      | `registerLanguageDirectory(path)`    | —                     |
-| Icons                 | `registerIconDirectory(path)`        | —                     |
-| External URL source   | `registerExternalUrlSource(source)`  | —                     |
+| Component             | Registration call                    | Page                             |
+| --------------------- | ------------------------------------ | -------------------------------- |
+| Library Handler       | `registerLibraryHandler(handler)`    | [[development/Library-Handler]]  |
+| Attribute Source      | `registerAttributeSource(source)`    | [[development/Attribute-Source]] |
+| Track Identifier      | `registerTrackIdentifier(id)`        | [[users/Identifiers]]            |
+| Artist Identifier     | `registerArtistIdentifier(id)`       | [[users/Identifiers]]            |
+| Album Identifier      | `registerAlbumIdentifier(id)`        | [[users/Identifiers]]            |
+| Ephemeral Source      | `registerEphemeralSource(source)`    | [[users/Ephemeral-Sources]]      |
+| Search Source         | `registerSearchSource(source)`       | [[development/Search-Source]]    |
+| Task                  | `registerTask(task)`                 | See below                        |
+| Global config         | `registerConfigManager(mgr)`         | [[development/Config-Manager]]   |
+| Per-user config       | `registerUserConfigManager(id, mgr)` | [[development/Config-Manager]]   |
+| Workflow step/trigger | `getWorkflowClient()`                | [[development/Workflow-Steps]]   |
+| Language strings      | `registerLanguageDirectory(path)`    | —                                |
+| Icons                 | `registerIconDirectory(path)`        | —                                |
+| External URL source   | `registerExternalUrlSource(source)`  | —                                |
 
 ## Tasks
 

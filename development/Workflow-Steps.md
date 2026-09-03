@@ -16,17 +16,17 @@ A trigger watches for a condition and fires the workflow when it occurs.
 
 ```ts
 await workflowClient.registerStep({
-  id: "my-trigger",
-  type: "trigger",
-  getOptions() {
-    return [{ id: "interval", type: "integer" }];
-  },
-  create(ctx) {
-    const interval = ctx.getOption("interval", "integer") ?? 60;
-    const timer = setInterval(() => ctx.activate(false), interval * 1000);
-    // return a cleanup function
-    return () => clearInterval(timer);
-  },
+	id: "my-trigger",
+	type: "trigger",
+	getOptions() {
+		return [{ id: "interval", type: "integer" }];
+	},
+	create(ctx) {
+		const interval = ctx.getOption("interval", "integer") ?? 60;
+		const timer = setInterval(() => ctx.activate(false), interval * 1000);
+		// return a cleanup function
+		return () => clearInterval(timer);
+	},
 });
 ```
 
@@ -48,21 +48,21 @@ A step is an action that runs as part of a workflow after a trigger fires.
 
 ```ts
 await workflowClient.registerStep({
-  id: "my-step",
-  type: "step",
-  getOptions() {
-    return [
-      { id: "target", type: "string" },
-      { id: "dry-run", type: "boolean" },
-    ];
-  },
-  async run(ctx) {
-    const target = ctx.getOption("target", "string");
-    const dryRun = ctx.getOption("dry-run", "boolean") ?? false;
-    ctx.updateProgress(0);
-    await doSomething(target, dryRun);
-    ctx.updateProgress(1);
-  },
+	id: "my-step",
+	type: "step",
+	getOptions() {
+		return [
+			{ id: "target", type: "string" },
+			{ id: "dry-run", type: "boolean" },
+		];
+	},
+	async run(ctx) {
+		const target = ctx.getOption("target", "string");
+		const dryRun = ctx.getOption("dry-run", "boolean") ?? false;
+		ctx.updateProgress(0);
+		await doSomething(target, dryRun);
+		ctx.updateProgress(1);
+	},
 });
 ```
 

@@ -6,22 +6,22 @@ An `AttributeSource` is the plugin component that enriches tracks, artists, and 
 
 ```ts
 ctx.registerAttributeSource({
-  id: "my-source",
-  enable(apiCtx) {
-    /* register attribute definitions */
-  },
-  getName() {
-    return "My Attribute Source";
-  },
-  async getTrackAttributeValues(helper) {
-    /* return metadata */
-  },
-  async getArtistAttributeValues(helper) {
-    /* return metadata */
-  },
-  async getAlbumAttributeValues(helper) {
-    /* return metadata */
-  },
+	id: "my-source",
+	enable(apiCtx) {
+		/* register attribute definitions */
+	},
+	getName() {
+		return "My Attribute Source";
+	},
+	async getTrackAttributeValues(helper) {
+		/* return metadata */
+	},
+	async getArtistAttributeValues(helper) {
+		/* return metadata */
+	},
+	async getAlbumAttributeValues(helper) {
+		/* return metadata */
+	},
 });
 ```
 

@@ -6,17 +6,17 @@ A `SearchSource` is the plugin component that provides the search algorithm for 
 
 ```ts
 ctx.registerSearchSource({
-  id: "my-search",
-  enable(apiCtx) {},
-  getName() {
-    return "My Search";
-  },
-  getCapabilities(entities) {
-    return { sortMethods: [], filterableAttributes: [] };
-  },
-  async search(query) {
-    return { tracks: [], artists: [], albums: [] };
-  },
+	id: "my-search",
+	enable(apiCtx) {},
+	getName() {
+		return "My Search";
+	},
+	getCapabilities(entities) {
+		return { sortMethods: [], filterableAttributes: [] };
+	},
+	async search(query) {
+		return { tracks: [], artists: [], albums: [] };
+	},
 });
 ```
 
