@@ -5,7 +5,7 @@
 - [[Installation]]
 - [[Getting Started]]
 
-**Users**
+**How to use**
 
 - [[users/Libraries]]
 - [[users/Attributes]]
