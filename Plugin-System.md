@@ -1,15 +1,13 @@
 # Plugin System
 
-<!-- PLAN: overview page for the plugin system architecture -->
+Plugins are the primary extension model for Pipe Bomb. Music sources, metadata providers, search backends, and automation steps are provided by plugins - nothing is hardcoded into the server.
 
-Plugins are the primary extension model for Pipe Bomb. All music sources, metadata providers, search backends, and automation steps are provided by plugins — nothing is hardcoded into the server.
-
-## What a plugin is
+## What is a plugin?
 
 A plugin is a Node.js package installed into the server's plugin directory. It exports a single default class that extends the base `Plugin` interface from the SDK:
 
 ```ts
-import { Plugin, PluginApiContext } from "@pipe-bomb/sdk";
+import { Plugin, PluginApiContext } from "@pipe-bomb/plugin-sdk";
 
 export default class MyPlugin extends Plugin {
 	async enable(ctx: PluginApiContext): Promise<void> { ... }
@@ -17,7 +15,7 @@ export default class MyPlugin extends Plugin {
 }
 ```
 
-The server loads all subdirectories of the plugin directory at startup, calls `enable()` on each, and passes a `PluginApiContext` that the plugin uses to register its capabilities.
+The server loads all subdirectories of the plugin directory at startup (except for directories that start with `.`), calls `enable()` on each, and passes a `PluginApiContext` that the plugin uses to register its capabilities.
 
 ## What plugins can register
 
@@ -54,7 +52,7 @@ See [[Marketplace]] for installing from a curated registry.
 
 ## Plugin inter-communication
 
-Plugins can retrieve other loaded plugins via `ctx.getPlugin(pluginId)`. This returns the raw plugin instance, so the calling plugin must know the API the target plugin exposes. This is the mechanism for plugin dependency chains (e.g., an attribute source depending on an identifier result already computed by another plugin).
+Plugins can retrieve other loaded plugins via `ctx.getPlugin(pluginId)`. This returns the raw plugin instance, so the calling plugin must know the API the target plugin exposes. This is the mechanism for plugin dependency chains.
 
 ## Related pages
 
